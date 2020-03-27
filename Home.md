@@ -1,1 +1,1 @@
-Welcome to the transfermarkt-parser wiki!
+[API Methods](https://github.com/mlipilin/transfermarkt-parser/wiki/API-methods)
