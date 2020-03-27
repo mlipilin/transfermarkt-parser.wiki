@@ -1,26 +1,26 @@
 ### Country
-* list
+* **list**
 
 ### Competition
-* list
+* **list**
 
 ### Season
-* list
+* **list**
 
 ### Club
-* list
+* **list**
 * get
 
 ### Player
-* list
+* **list**
 * get
 * marketValues
 * injures
 
 ### Matchday
-* list
+* **list**
 
 ### Game
-* list
+* **list**
 * get (with goals, substitution and cards)
 
